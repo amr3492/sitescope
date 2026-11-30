@@ -1,1 +1,0 @@
-{"name":"seo-audit","version":"1.0.0","type":"module","private":true,"scripts":{"start":"node server.mjs","test":"node robots.test.mjs && node test.mjs"},"engines":{"node":">=20"},"dependencies":{"@libsql/client":"^0.18.0","linkedom":"^0.18.0"}}
